@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anonymous Chat</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#001013;
+}
+
+.card{
+
+    width:400px;
+
+    background:#446955;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+
+}
+
+.card h1{
+
+    color:#ADCDB9;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+.card p{
+
+    color:white;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    margin-bottom:15px;
+
+    background:#ADCDB9;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#69937D;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.2s;
+
+}
+
+button:hover{
+
+    background:#ADCDB9;
+
+    color:#001013;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Anonymous Chat</h1>
+
+    <p>Enter a nickname and start chatting</p>
+
+    <form action="/chat" method="get">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter nickname"
+            required
+        >
+
+        <button type="submit">
+            Join Chat
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
