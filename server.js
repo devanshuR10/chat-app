@@ -70,10 +70,8 @@ app.get("/chat", (req, res) => {
 
 });
 
-server.listen(2001, () => {
+const PORT = process.env.PORT || 2001;
 
-    console.log(
-        "Server Started http://localhost:2001"
-    );
-
+server.listen(PORT, () => {
+    console.log(`Server Started on port ${PORT}`);
 });
